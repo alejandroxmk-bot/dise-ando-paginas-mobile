@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap");
+
+:root {
+  --main-color-brown: #b87848;
+  --sec-color-brown: #50291d;
+  --dark-color-brown: #41241d;
+  --main-color-white: #f9f0e1;
+  --main-font-family: "Sen", sans-serif;
+}
+
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a,
+button {
+  all: unset;
+}
+
+body {
+  background-color: var(--main-color-brown);
+  font-family: var(--main-font-family);
+  min-height: 100vh;
+  width: 100vw;
+  color: var(--dark-color-brown);
+}
+.container {
+  display: grid;
+  grid-template:
+    "main" 2.5fr
+    "footer" 1fr;
+}
+.main {
+  grid-area: main;
+}
+.footer {
+  grid-area: footer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.footer article {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer article a {
+  background-color: var(--dark-color-brown);
+  width: 100%;
+  height: 60px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.footer article a i {
+  color: var(--main-color-white);
+  font-size: 35px;
+}
+.footer article a:hover {
+  background-color: var(--sec-color-brown);
+}
